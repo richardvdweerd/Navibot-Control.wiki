@@ -31,7 +31,7 @@ Status led glued in place. The photo was taken before the heat shrink tube was p
 Status led seen from top.
 
 ## Step 4. Creating the PCB
-According th the schematics you can create a little PCB with a 2N2222 transistor and a resistor for each connected switch. The orange wires are connected to the switches, the green wires to the ESP8266 and the black wire to ground.
+According to the schematics you can create a little PCB with a 2N2222 transistor and a resistor for each connected switch. The orange wires are connected to the switches, the green wires to the ESP8266 and the black wire to ground.
 
 ![PCB](https://github.com/richardvdweerd/Navibot-Control/blob/master/images/7.%20little%20custom%20pcb.jpg)
 PCB
