@@ -25,7 +25,7 @@ Cut out hole for the status led
 Cut out for the wires
 
 ![status led glued in place](https://github.com/richardvdweerd/Navibot-Control/blob/master/images/5.%20status%20led%20glued%20in%20place.jpg)
-Status led glued in place
+Status led glued in place. The photo was taken before the heat shrink tube was placed.
 
 ![status led from top](https://github.com/richardvdweerd/Navibot-Control/blob/master/images/6.%20status%20led%20from%20top.jpg)
 Status led seen from top.
