@@ -36,3 +36,7 @@ According to the schematics you can create a little PCB with a 2N2222 transistor
 ![PCB](https://github.com/richardvdweerd/Navibot-Control/blob/master/images/7.%20little%20custom%20pcb.jpg)
 PCB
 
+## Step 5. Hide it in the Navibot
+After connecting up all the wires, you can hide all components into the Navibot. The little PCB was wrapped up in heat shrink tubing and the ESP8266 was placed in a little plastic box. They fit perfectly in two cavities in the back of the Navibot.
+![ESP8266 and PCB inside the Navibot](https://github.com/richardvdweerd/Navibot-Control/blob/master/images/8.%20ESP%20and%20pcb%20in%20place.jpg)
+ESP8266 and PCB inside the Navibot
